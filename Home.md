@@ -1,4 +1,3 @@
-# mft-sample-application-golang
 ``
 # Sample application - for MFT REST service.
 ``
@@ -20,7 +19,7 @@ The above executable will accepts hostName, portNumber and the serviceName (agen
 **Example:**
 1.) Execute the command with default value
 
-         _mftRESTsampleApplication.exe_
+       _mftRESTSampleApplication.exe_
 
 2.) Execute the command by passing values
 
