@@ -1,5 +1,7 @@
 # mft-sample-application-golang
-# This is a sample application, which gets the default attributes from MFT REST service.
+``
+# Sample application - for MFT REST service.
+``
 **How to use it ?**
 1) install golanguage
    _https://golang.org/doc/install_
@@ -15,10 +17,15 @@ eg.)
 **Options:**
 The above executable will accepts hostName, portNumber and the serviceName (agent/transfer) as input arguments.
 
-Example:
+**Example:**
 1.) Execute the command with default value
-          _mftRESTsampleApplication.exe_
+
+         _mftRESTsampleApplication.exe_
+
 2.) Execute the command by passing values
+
    _mftRESTsampleApplication.exe  -host 9.23.34.45 -port 8989 -service transfer_
+
 3.) Execute the command by passing just required values
+
    _mftRESTsampleApplication.exe -service transfer_
