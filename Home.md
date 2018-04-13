@@ -1,6 +1,6 @@
 ``
-# Sample application - for MFT REST service.
-``
+##  Sample application - for MFT REST service.
+
 **How to use it ?**
 1) install golanguage
    _https://golang.org/doc/install_
@@ -8,7 +8,7 @@
 eg.)
    _ set GOPATH=C:\Users\IBM_ADMIN\goWorkspace_
 3) build the application 
-  >_go build mftRESTsampleApplication.go_
+  _go build mftRESTsampleApplication.go_
   The above command will generate an executable by name **mftRESTsampleApplication.exe**
 4) All set to work with the sample application in go.
 
@@ -18,13 +18,10 @@ The above executable will accepts hostName, portNumber and the serviceName (agen
 
 **Example:**
 1.) Execute the command with default value
-
-       _mftRESTSampleApplication.exe_
+_mftRESTSampleApplication.exe_
 
 2.) Execute the command by passing values
-
-   _mftRESTsampleApplication.exe  -host 9.23.34.45 -port 8989 -service transfer_
+   __mftRESTsampleApplication.exe  -host 9.23.34.45 -port 8989 -service transfer__
 
 3.) Execute the command by passing just required values
-
-   _mftRESTsampleApplication.exe -service transfer_
+_   _mftRESTsampleApplication.exe -service transfer__
